@@ -1,5 +1,6 @@
-n = input()
-if n == "python123":
-    print("correct")
-else:
-    print("error")
+n = 1
+while n <= 5:
+    print(n)
+
+    n += 1
+
