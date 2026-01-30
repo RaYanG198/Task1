@@ -1,5 +1,7 @@
 n = int(input())
-if n == 7:
-    print("Happy number")
+x = int(input())
+
+if n > x:
+    print(n - x)
 else:
-    print("Unhappy")
+    print(x - n)
