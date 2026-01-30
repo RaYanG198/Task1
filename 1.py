@@ -1,5 +1,7 @@
 n = int(input())
-if n > 1000:
-    print(n * 9 / 10)
+if n == 5:
+    print("Отлично")
+elif n == 4:
+    print("Хорошо")
 else:
-    print(n)
+    print("Старайся")
