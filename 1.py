@@ -1,5 +1,4 @@
-n = input()
-if len(n) > 5:
-    print("Длинное")
-else:
-    print("Короткое")
+n = int(input())
+while n <= 100:
+    n *= 2
+    print(n)
