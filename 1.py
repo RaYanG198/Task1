@@ -1,4 +1,4 @@
-n = int(input())
-x = int(input())
-print((n + x) / 2)
+login = input()
+if login != "admin":
+    print("Доступ запрещён")
 
