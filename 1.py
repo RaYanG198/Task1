@@ -1,8 +1,9 @@
-x = input()
 n = int(input())
-for i in range(n):
+x = int(input())
+if n > x:
+    print(n)
+else:
     print(x)
-
 
 
 
