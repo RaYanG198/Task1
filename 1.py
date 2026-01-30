@@ -1,7 +1,5 @@
-n = int(input())
-if n > 0:
-    print("Плюс")
-elif n < 0:
-    print("Минус")
+n = input()
+if n == "python123":
+    print("correct")
 else:
-    print("Ноль")
+    print("error")
