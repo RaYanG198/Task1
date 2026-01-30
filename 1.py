@@ -1,5 +1,8 @@
-age = int(input())
-if age > 17:
-    print("Доступ разрешен")
-else:
-    print("Мал ещё")
+x = input()
+n = int(input())
+for i in range(n):
+    print(x)
+
+
+
+
