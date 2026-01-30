@@ -1,6 +1,5 @@
-for i in range(1, 11):
-    print(2 * i)
-
-    
-
-  
+n = int(input())
+if n > 1000:
+    print(n * 9 / 10)
+else:
+    print(n)
