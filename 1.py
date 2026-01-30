@@ -1,3 +1,5 @@
-n = input()
-if "А" in n:
-    print("Начинается на А")
+n = int(input())
+if n == 7:
+    print("Happy number")
+else:
+    print("Unhappy")
