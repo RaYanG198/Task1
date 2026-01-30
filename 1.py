@@ -1,9 +1,7 @@
 n = int(input())
-x = int(input())
-if n > x:
-    print(n)
+if n > 0:
+    print("Плюс")
+elif n < 0:
+    print("Минус")
 else:
-    print(x)
-
-
-
+    print("Ноль")
