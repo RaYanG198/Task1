@@ -1,6 +1,5 @@
-n = int(input()) and range(10, 20)
-if n == range:
-   print("в диапазоне")
+n = input()
+if len(n) > 5:
+    print("Длинное")
 else:
-   print("не в зоне")
-
+    print("Короткое")
