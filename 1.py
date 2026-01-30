@@ -1,4 +1,6 @@
-n = int(input())
-x = int(input())
-res = n + x
-print(f"Сумма {n} и {x} равна {res}")
+n = int(input()) and range(10, 20)
+if n == range:
+   print("в диапазоне")
+else:
+   print("не в зоне")
+
