@@ -1,4 +1,4 @@
 n = int(input())
-x = int(input())
-if n > 0 and x > 0:
-    print(n * x)
+while n >= 0:
+    print(n)
+    n -= 1 
